@@ -279,7 +279,7 @@ final class ShipMachine {
                     sh.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.INVISIBILITY, Integer.MAX_VALUE, 0, false, false, false));
                     sh.setPersistent(false);
                     sh.setCollidable(true);
-                    if (sh instanceof org.bukkit.material.Colorable col) col.setColor(org.bukkit.DyeColor.BLACK);
+                    sh.setColor(org.bukkit.DyeColor.BLACK);
                     sh.addScoreboardTag("mbship");
                     sh.addScoreboardTag("mbsiege");
                 });
